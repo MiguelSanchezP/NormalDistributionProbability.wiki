@@ -8,7 +8,7 @@ After that the application will finish and print a solution to the problem intro
 ### Why I'm not getting the correct solution?
 There are a few reasons of why the application would not work as expected:
 1. The user is introducing the decimal values separated with a comma instead of with a dot (this is a typical error in Europe). For example:
-_Enter the value of the mean (μ): 3**,**54_ --> this will cause an error and the the application will not proceed
+_Enter the value of the mean (μ): 3 **,** 54_ --> this will cause an error and the the application will not proceed
 
 2. The user isn't introducing a number on the menu option. For example:
 _Your option: **A**_ --> this will cause another error.
