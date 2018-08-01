@@ -1,0 +1,7 @@
+## About the application
+### What is the Normal Distribution Probability Application?
+This is a simple command line calculator, it can be used to solve any probability problem that can be represented on the normal distribution curve. Values like the mean, the variance and the standard variance can be changed to face the problem in a more comfortable way. There are also some other details that help in the operation of the calculator, like for example the possibility of augmenting/decreasing the quantity of decimals of the output, or the length of the expansion in the formula.
+### How does it work? 
+The user will want to configure some parameters like the mean and the variance, so him/her can use it for a determined case. After that, he/she must specify what is the operation that want to be done, and all values are set, the calculator will compute them and give an output.
+### How does it get the final value?
+The machine gets all the values given by the user, and after that it converts them, so it can compute accordingly to the Central Limit Theorem, and after this is done, it calculates the final value by the Gaussian error function, (it makes the expansion using the Taylor's series). Sigma in Taylor's series will be computed n times (n could be established by the user). Obviously as n → ∞, more precision will be obtained.
