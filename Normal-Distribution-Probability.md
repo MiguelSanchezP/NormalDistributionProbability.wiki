@@ -1,6 +1,6 @@
 Welcome to the Normal Distribution Probability wiki!
-### Operating the application
-## How is it used?
+## Operating the application
+### How is it used?
 This is a very basic application, when you execute, it will show a menu that contains some options, to use one of those the only thing that need to be done is to type the number and press the enter key. After that the application will react according to what you decided. In some cases there will be another menu, where you can select between multiple options and in other ones, there will be some fields that must be completed, for example:
 _Enter the value of the mean (μ):_
 In an example like above you should enter the value and press enter:
